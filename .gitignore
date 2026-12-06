@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Session cache & auth tokens
+.dwf_session.json
+.dwf_api_cache.json
+
+# Output data
+results.json
+
+# Web frontend build & dependencies
+web/node_modules/
+web/dist/
+
+.dwf_api_cache.json
+.dwf_session.json

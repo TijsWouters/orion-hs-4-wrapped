@@ -1,0 +1,1207 @@
+{
+  "team": {
+    "id": "ckl8h2x-hs-4",
+    "name": "Rensa Family Orion HS 4",
+    "clubCode": "ckl8h2x",
+    "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg"
+  },
+  "matches_analyzed": 11,
+  "match_results": {
+    "matches_played": 11,
+    "wins": 5,
+    "losses": 6,
+    "win_pct": 45.5,
+    "sets_won": 20,
+    "sets_lost": 27
+  },
+  "played_locations": [
+    {
+      "city": "Doetinchem",
+      "latitude": 51.965,
+      "longitude": 6.288,
+      "match_count": 6,
+      "venues": [
+        "Topsporthal Achterhoek"
+      ]
+    },
+    {
+      "city": "Aalten",
+      "latitude": 51.925,
+      "longitude": 6.58,
+      "match_count": 1,
+      "venues": [
+        "Stationsplein"
+      ]
+    },
+    {
+      "city": "Eefde",
+      "latitude": 52.166,
+      "longitude": 6.223,
+      "match_count": 1,
+      "venues": [
+        "De Stuw"
+      ]
+    },
+    {
+      "city": "Groenlo",
+      "latitude": 52.043,
+      "longitude": 6.62,
+      "match_count": 1,
+      "venues": [
+        "Den Elshof"
+      ]
+    },
+    {
+      "city": "Lochem",
+      "latitude": 52.161,
+      "longitude": 6.411,
+      "match_count": 1,
+      "venues": [
+        "De Beemd"
+      ]
+    },
+    {
+      "city": "Winterswijk",
+      "latitude": 51.972,
+      "longitude": 6.72,
+      "match_count": 1,
+      "venues": [
+        "Sport en Turnhal"
+      ]
+    }
+  ],
+  "score_data_coverage": {
+    "total_finished_matches": 11,
+    "matches_with_rally_logs": 10,
+    "matches_with_fallback_scores": 1,
+    "matches_without_point_scores": 0,
+    "fallback_sets": 4,
+    "fallback_details": [
+      {
+        "match_id": "82ab30c3-be86-4078-bb7c-fc390289aa84",
+        "match_reference": "H1D-DE",
+        "set_number": 1,
+        "score": "14-25",
+        "source": "scoresheet_set_score"
+      },
+      {
+        "match_id": "82ab30c3-be86-4078-bb7c-fc390289aa84",
+        "match_reference": "H1D-DE",
+        "set_number": 2,
+        "score": "12-25",
+        "source": "scoresheet_set_score"
+      },
+      {
+        "match_id": "82ab30c3-be86-4078-bb7c-fc390289aa84",
+        "match_reference": "H1D-DE",
+        "set_number": 3,
+        "score": "18-25",
+        "source": "scoresheet_set_score"
+      },
+      {
+        "match_id": "82ab30c3-be86-4078-bb7c-fc390289aa84",
+        "match_reference": "H1D-DE",
+        "set_number": 4,
+        "score": "19-25",
+        "source": "scoresheet_set_score"
+      }
+    ]
+  },
+  "players_played": [
+    {
+      "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+      "name": "Twan Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg",
+      "numbers": [
+        9
+      ],
+      "is_libero": false,
+      "matches_played": 10,
+      "sets_played": 38,
+      "points_played": 1742
+    },
+    {
+      "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+      "name": "Bram Bruggink",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg",
+      "numbers": [
+        3,
+        11
+      ],
+      "is_libero": false,
+      "matches_played": 10,
+      "sets_played": 36,
+      "points_played": 1652
+    },
+    {
+      "id": "25a1545b-a449-4970-9ceb-a2772b787fe5",
+      "name": "Daan Zanting",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CKN3J5V.jpg",
+      "numbers": [
+        1,
+        11
+      ],
+      "is_libero": false,
+      "matches_played": 10,
+      "sets_played": 37,
+      "points_played": 1576
+    },
+    {
+      "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+      "name": "Yannick Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg",
+      "numbers": [
+        8
+      ],
+      "is_libero": false,
+      "matches_played": 10,
+      "sets_played": 34,
+      "points_played": 1539
+    },
+    {
+      "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+      "name": "Steijn Kruger",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg",
+      "numbers": [
+        5
+      ],
+      "is_libero": false,
+      "matches_played": 10,
+      "sets_played": 33,
+      "points_played": 1452
+    },
+    {
+      "id": "780442ff-3630-4b38-afba-453548b21029",
+      "name": "Floris Willemsen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg",
+      "numbers": [
+        7
+      ],
+      "is_libero": false,
+      "matches_played": 8,
+      "sets_played": 26,
+      "points_played": 1232
+    },
+    {
+      "id": "318f90a0-bf87-4224-bed9-9f9aa44569c4",
+      "name": "Loek van Veldhuizen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CND7F3Y.jpg",
+      "numbers": [
+        3
+      ],
+      "is_libero": false,
+      "matches_played": 7,
+      "sets_played": 24,
+      "points_played": 1129
+    },
+    {
+      "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+      "name": "Bowen de Haas",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg",
+      "numbers": [
+        1,
+        2,
+        4
+      ],
+      "is_libero": false,
+      "matches_played": 6,
+      "sets_played": 21,
+      "points_played": 962
+    },
+    {
+      "id": "0a3eb9b3-edc7-4024-8369-0747d5f62f8e",
+      "name": "Erwin Schmitz",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CDJ7X6N.jpg",
+      "numbers": [
+        1
+      ],
+      "is_libero": false,
+      "matches_played": 1,
+      "sets_played": 5,
+      "points_played": 199
+    },
+    {
+      "id": "983ca0b2-0520-4ccb-9c4f-36778b8c45a3",
+      "name": "Marvin Bijvank",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CRH0B8C.jpg",
+      "numbers": [
+        15
+      ],
+      "is_libero": true,
+      "matches_played": 3,
+      "sets_played": 0,
+      "points_played": 163
+    },
+    {
+      "id": "514b2ff0-b126-40c5-a2c3-dbeabdb3cb48",
+      "name": "Ren\u00e9 Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CFC4K26.jpg",
+      "numbers": [
+        7
+      ],
+      "is_libero": false,
+      "matches_played": 1,
+      "sets_played": 4,
+      "points_played": 163
+    },
+    {
+      "id": "95bb564a-e63c-4057-aef1-e8348f2a7f3f",
+      "name": "Tijs Wouters",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMG2X79.jpg",
+      "numbers": [
+        12
+      ],
+      "is_libero": true,
+      "matches_played": 9,
+      "sets_played": 0,
+      "points_played": 163
+    },
+    {
+      "id": "187be568-2fac-466d-a947-dc58c628ce38",
+      "name": "Nico van de Kamp",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CFL5V7A.jpg",
+      "numbers": [
+        7
+      ],
+      "is_libero": false,
+      "matches_played": 1,
+      "sets_played": 4,
+      "points_played": 161
+    },
+    {
+      "id": "86d69284-67e7-4112-ac84-830a03579320",
+      "name": "Luuk Klaassen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CPX2J3D.jpg",
+      "numbers": [
+        2
+      ],
+      "is_libero": false,
+      "matches_played": 1,
+      "sets_played": 2,
+      "points_played": 75
+    }
+  ],
+  "opponent_images": [
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6N3Q.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6R56.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC8F8H.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CPY1V4I.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6J1C.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6Q42.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6L9Q.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6H8D.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CNY5K7K.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6R45.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CPN3G6A.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CNP4X1J.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CNK5S4B.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CNW0R2D.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHZ9C5N.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CPG0N8J.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJL9J52.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CNK1G0T.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CLN1Y0E.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFH6X1L.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFH6K9O.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFH6L2K.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CLL9R7G.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHM9B6W.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHW4B25.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CKR6J78.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJS1J6C.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHL2Y4N.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHM8Z8X.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC9D3B.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC9W07.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC9C7C.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC9M12.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC9F1F.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC9H6Q.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC8X94.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CGY7V6J.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC3L0C.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC3H0Y.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CMJ1J4E.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFQ3L42.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CRD1F7I.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJP9T1M.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC3P5J.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFF2H0G.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJT1Y6U.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CPG4K5B.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHH2H0I.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJQ7W03.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CLY9F73.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFB7B5O.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFB7B6P.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFB9R2B.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CKR9J4K.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CMP9B44.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHQ2Z4R.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFT0Q34.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CKC7B3G.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CKN8G7F.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CMV1X77.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CPX2W3I.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHL3B1O.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFV7X9U.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC8S7L.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6Q3Z.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CLV4T02.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC5X8M.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFH5H45.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHS4F3O.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHV7P5O.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHW6X0L.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CKQ0L2M.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CKZ6S5L.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CPM6T3K.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CPN7Z0N.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CNB3R76.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFC6G46.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CCV6N7S.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFD1B14.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFD2D6K.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFD2H4U.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFD2T1T.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CFH1Z23.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHF6B4Y.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHG6G4M.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CHT0D5N.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJF2Y09.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJH2Q5S.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CLL5L0F.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJD3L5O.jpg",
+    "https://assets.nevobo.nl/persoon/pasfoto/CJK3Z7F.jpg"
+  ],
+  "total_points_played": 1926,
+  "total_points_won": 938,
+  "total_points_lost": 988,
+  "total_time_on_court": {
+    "seconds": 56569.7,
+    "formatted": "15h 42m 50s",
+    "per_match": [
+      {
+        "match_id": "0d605ac1-4266-4011-9405-81c373c6f084",
+        "match_reference": "BH1B20-CA",
+        "opponent": "Bovo HS 3",
+        "date": "2026-09-10T18:30:00.000Z",
+        "score": "0-3",
+        "duration_seconds": 4478.1,
+        "duration_formatted": "1h 14m 38s"
+      },
+      {
+        "match_id": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
+        "match_reference": "BH1B20-BC",
+        "opponent": "Villaggio Wivoc HS 2",
+        "date": "2026-09-12T10:30:00.000Z",
+        "score": "3-0",
+        "duration_seconds": 3882.7,
+        "duration_formatted": "1h 04m 43s"
+      },
+      {
+        "match_id": "5516423a-39f9-42b2-8702-71c2d189f580",
+        "match_reference": "H1D-EF",
+        "opponent": "Rivo HS 1",
+        "date": "2026-09-26T15:30:00.000Z",
+        "score": "3-2",
+        "duration_seconds": 6069.3,
+        "duration_formatted": "1h 41m 09s"
+      },
+      {
+        "match_id": "88ca09d0-986f-4c84-bcc2-bf181d4e3898",
+        "match_reference": "H1D-EJ",
+        "opponent": "Elite/Dynamo HS 1",
+        "date": "2026-10-03T15:30:00.000Z",
+        "score": "2-3",
+        "duration_seconds": 6834.7,
+        "duration_formatted": "1h 53m 55s"
+      },
+      {
+        "match_id": "6d151178-d9a7-450e-8aec-b13bfc5d46f5",
+        "match_reference": "H1D-GE",
+        "opponent": "VIOS Eefde HS 2",
+        "date": "2026-10-17T16:00:00.000Z",
+        "score": "3-2",
+        "duration_seconds": 5647.6,
+        "duration_formatted": "1h 34m 08s"
+      },
+      {
+        "match_id": "1b26efbc-2df1-4893-88a4-8b55ed1f6dc4",
+        "match_reference": "H1D-EC",
+        "opponent": "A.B.S. HS 1",
+        "date": "2026-10-31T16:30:00.000Z",
+        "score": "3-2",
+        "duration_seconds": 6607.8,
+        "duration_formatted": "1h 50m 08s"
+      },
+      {
+        "match_id": "a150f1d8-6925-4394-a0f4-948bec269d3d",
+        "match_reference": "H1D-BE",
+        "opponent": "Bovo HS 3",
+        "date": "2026-11-04T20:00:00.000Z",
+        "score": "0-4",
+        "duration_seconds": 5055.6,
+        "duration_formatted": "1h 24m 16s"
+      },
+      {
+        "match_id": "51cb8fc0-5dda-4b06-b9a1-eee90d837f78",
+        "match_reference": "H1D-EA",
+        "opponent": "Bovo HS 2",
+        "date": "2026-11-14T16:30:00.000Z",
+        "score": "2-3",
+        "duration_seconds": 6678.7,
+        "duration_formatted": "1h 51m 19s"
+      },
+      {
+        "match_id": "cbd3fca0-942d-4573-9be0-75a69f3215fa",
+        "match_reference": "H1D-IE",
+        "opponent": "Grol HS 2",
+        "date": "2026-11-21T13:30:00.000Z",
+        "score": "1-3",
+        "duration_seconds": 4667.8,
+        "duration_formatted": "1h 17m 48s"
+      },
+      {
+        "match_id": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
+        "match_reference": "H1D-EH",
+        "opponent": "Villaggio Wivoc HS 2",
+        "date": "2026-11-28T16:30:00.000Z",
+        "score": "3-1",
+        "duration_seconds": 6647.5,
+        "duration_formatted": "1h 50m 47s"
+      }
+    ]
+  },
+  "most_points_played": [
+    {
+      "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+      "name": "Twan Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg",
+      "points_played": 1742
+    },
+    {
+      "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+      "name": "Bram Bruggink",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg",
+      "points_played": 1652
+    },
+    {
+      "id": "25a1545b-a449-4970-9ceb-a2772b787fe5",
+      "name": "Daan Zanting",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CKN3J5V.jpg",
+      "points_played": 1576
+    },
+    {
+      "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+      "name": "Yannick Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg",
+      "points_played": 1539
+    },
+    {
+      "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+      "name": "Steijn Kruger",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg",
+      "points_played": 1452
+    },
+    {
+      "id": "780442ff-3630-4b38-afba-453548b21029",
+      "name": "Floris Willemsen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg",
+      "points_played": 1232
+    },
+    {
+      "id": "318f90a0-bf87-4224-bed9-9f9aa44569c4",
+      "name": "Loek van Veldhuizen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CND7F3Y.jpg",
+      "points_played": 1129
+    },
+    {
+      "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+      "name": "Bowen de Haas",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg",
+      "points_played": 962
+    },
+    {
+      "id": "0a3eb9b3-edc7-4024-8369-0747d5f62f8e",
+      "name": "Erwin Schmitz",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CDJ7X6N.jpg",
+      "points_played": 199
+    },
+    {
+      "id": "983ca0b2-0520-4ccb-9c4f-36778b8c45a3",
+      "name": "Marvin Bijvank",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CRH0B8C.jpg",
+      "points_played": 163
+    },
+    {
+      "id": "514b2ff0-b126-40c5-a2c3-dbeabdb3cb48",
+      "name": "Ren\u00e9 Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CFC4K26.jpg",
+      "points_played": 163
+    },
+    {
+      "id": "95bb564a-e63c-4057-aef1-e8348f2a7f3f",
+      "name": "Tijs Wouters",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMG2X79.jpg",
+      "points_played": 163
+    },
+    {
+      "id": "187be568-2fac-466d-a947-dc58c628ce38",
+      "name": "Nico van de Kamp",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CFL5V7A.jpg",
+      "points_played": 161
+    },
+    {
+      "id": "86d69284-67e7-4112-ac84-830a03579320",
+      "name": "Luuk Klaassen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CPX2J3D.jpg",
+      "points_played": 75
+    }
+  ],
+  "best_servers": [
+    {
+      "id": "187be568-2fac-466d-a947-dc58c628ce38",
+      "name": "Nico van de Kamp",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CFL5V7A.jpg",
+      "serves_total": 17,
+      "serves_won": 10,
+      "win_pct": 58.8
+    },
+    {
+      "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+      "name": "Bowen de Haas",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg",
+      "serves_total": 94,
+      "serves_won": 54,
+      "win_pct": 57.4
+    },
+    {
+      "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+      "name": "Twan Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg",
+      "serves_total": 142,
+      "serves_won": 78,
+      "win_pct": 54.9
+    },
+    {
+      "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+      "name": "Steijn Kruger",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg",
+      "serves_total": 110,
+      "serves_won": 52,
+      "win_pct": 47.3
+    },
+    {
+      "id": "780442ff-3630-4b38-afba-453548b21029",
+      "name": "Floris Willemsen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg",
+      "serves_total": 91,
+      "serves_won": 43,
+      "win_pct": 47.3
+    },
+    {
+      "id": "0a3eb9b3-edc7-4024-8369-0747d5f62f8e",
+      "name": "Erwin Schmitz",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CDJ7X6N.jpg",
+      "serves_total": 17,
+      "serves_won": 8,
+      "win_pct": 47.1
+    },
+    {
+      "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+      "name": "Yannick Bohmer",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg",
+      "serves_total": 101,
+      "serves_won": 47,
+      "win_pct": 46.5
+    },
+    {
+      "id": "25a1545b-a449-4970-9ceb-a2772b787fe5",
+      "name": "Daan Zanting",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CKN3J5V.jpg",
+      "serves_total": 104,
+      "serves_won": 47,
+      "win_pct": 45.2
+    },
+    {
+      "id": "318f90a0-bf87-4224-bed9-9f9aa44569c4",
+      "name": "Loek van Veldhuizen",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CND7F3Y.jpg",
+      "serves_total": 80,
+      "serves_won": 35,
+      "win_pct": 43.8
+    },
+    {
+      "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+      "name": "Bram Bruggink",
+      "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg",
+      "serves_total": 112,
+      "serves_won": 44,
+      "win_pct": 39.3
+    }
+  ],
+  "top_5_longest_serve_streaks": [
+    {
+      "player": {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      "streak": 9,
+      "match_id": "5516423a-39f9-42b2-8702-71c2d189f580",
+      "match_reference": "H1D-EF",
+      "opponent": "Rivo HS 1",
+      "date": "2026-09-26T15:30:00.000Z",
+      "set_number": 2,
+      "score_from": "16-12",
+      "score_to": "25-12"
+    },
+    {
+      "player": {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      "streak": 7,
+      "match_id": "1b26efbc-2df1-4893-88a4-8b55ed1f6dc4",
+      "match_reference": "H1D-EC",
+      "opponent": "A.B.S. HS 1",
+      "date": "2026-10-31T16:30:00.000Z",
+      "set_number": 2,
+      "score_from": "14-12",
+      "score_to": "21-12"
+    },
+    {
+      "player": {
+        "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+        "name": "Yannick Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg"
+      },
+      "streak": 7,
+      "match_id": "cbd3fca0-942d-4573-9be0-75a69f3215fa",
+      "match_reference": "H1D-IE",
+      "opponent": "Grol HS 2",
+      "date": "2026-11-21T13:30:00.000Z",
+      "set_number": 2,
+      "score_from": "8-9",
+      "score_to": "15-9"
+    },
+    {
+      "player": {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      "streak": 7,
+      "match_id": "cbd3fca0-942d-4573-9be0-75a69f3215fa",
+      "match_reference": "H1D-IE",
+      "opponent": "Grol HS 2",
+      "date": "2026-11-21T13:30:00.000Z",
+      "set_number": 2,
+      "score_from": "17-13",
+      "score_to": "24-13"
+    },
+    {
+      "player": {
+        "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+        "name": "Twan Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg"
+      },
+      "streak": 5,
+      "match_id": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
+      "match_reference": "BH1B20-BC",
+      "opponent": "Villaggio Wivoc HS 2",
+      "date": "2026-09-12T10:30:00.000Z",
+      "set_number": 2,
+      "score_from": "20-18",
+      "score_to": "25-18"
+    }
+  ],
+  "top_5_longest_losing_streaks": [
+    {
+      "streak": 10,
+      "match_id": "88ca09d0-986f-4c84-bcc2-bf181d4e3898",
+      "match_reference": "H1D-EJ",
+      "opponent": "Elite/Dynamo HS 1",
+      "date": "2026-10-03T15:30:00.000Z",
+      "set_number": 4,
+      "score_from": "14-8",
+      "score_to": "14-18"
+    },
+    {
+      "streak": 8,
+      "match_id": "1b26efbc-2df1-4893-88a4-8b55ed1f6dc4",
+      "match_reference": "H1D-EC",
+      "opponent": "A.B.S. HS 1",
+      "date": "2026-10-31T16:30:00.000Z",
+      "set_number": 1,
+      "score_from": "12-10",
+      "score_to": "12-18"
+    },
+    {
+      "streak": 7,
+      "match_id": "0d605ac1-4266-4011-9405-81c373c6f084",
+      "match_reference": "BH1B20-CA",
+      "opponent": "Bovo HS 3",
+      "date": "2026-09-10T18:30:00.000Z",
+      "set_number": 3,
+      "score_from": "9-6",
+      "score_to": "9-13"
+    },
+    {
+      "streak": 7,
+      "match_id": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
+      "match_reference": "BH1B20-BC",
+      "opponent": "Villaggio Wivoc HS 2",
+      "date": "2026-09-12T10:30:00.000Z",
+      "set_number": 2,
+      "score_from": "12-7",
+      "score_to": "12-14"
+    },
+    {
+      "streak": 7,
+      "match_id": "cbd3fca0-942d-4573-9be0-75a69f3215fa",
+      "match_reference": "H1D-IE",
+      "opponent": "Grol HS 2",
+      "date": "2026-11-21T13:30:00.000Z",
+      "set_number": 3,
+      "score_from": "15-17",
+      "score_to": "15-24"
+    }
+  ],
+  "best_set_of_season": {
+    "match_id": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
+    "match_reference": "H1D-EH",
+    "opponent": "Villaggio Wivoc HS 2",
+    "date": "2026-11-28T16:30:00.000Z",
+    "set_number": 1,
+    "our_points": 25,
+    "opponent_points": 11,
+    "point_diff": 14,
+    "score": "25-11",
+    "won": true,
+    "players": [
+      {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      {
+        "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+        "name": "Bram Bruggink",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg"
+      },
+      {
+        "id": "780442ff-3630-4b38-afba-453548b21029",
+        "name": "Floris Willemsen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      },
+      {
+        "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+        "name": "Twan Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg"
+      },
+      {
+        "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+        "name": "Yannick Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg"
+      }
+    ],
+    "max_deficit": 0,
+    "max_deficit_score": null,
+    "max_lead": 15,
+    "max_lead_score": "23-8",
+    "duration_seconds": 1066.8,
+    "duration_formatted": "17m 47s",
+    "points_played": 36,
+    "points_per_minute": 2.02
+  },
+  "worst_set_of_season": {
+    "match_id": "a150f1d8-6925-4394-a0f4-948bec269d3d",
+    "match_reference": "H1D-BE",
+    "opponent": "Bovo HS 3",
+    "date": "2026-11-04T20:00:00.000Z",
+    "set_number": 3,
+    "our_points": 8,
+    "opponent_points": 25,
+    "point_diff": -17,
+    "score": "8-25",
+    "won": false,
+    "players": [
+      {
+        "id": "25a1545b-a449-4970-9ceb-a2772b787fe5",
+        "name": "Daan Zanting",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CKN3J5V.jpg"
+      },
+      {
+        "id": "86d69284-67e7-4112-ac84-830a03579320",
+        "name": "Luuk Klaassen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CPX2J3D.jpg"
+      },
+      {
+        "id": "187be568-2fac-466d-a947-dc58c628ce38",
+        "name": "Nico van de Kamp",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CFL5V7A.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      },
+      {
+        "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+        "name": "Twan Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg"
+      },
+      {
+        "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+        "name": "Yannick Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg"
+      }
+    ],
+    "max_deficit": 17,
+    "max_deficit_score": "8-25",
+    "max_lead": 2,
+    "max_lead_score": "3-1",
+    "duration_seconds": 1015.0,
+    "duration_formatted": "16m 55s",
+    "points_played": 33,
+    "points_per_minute": 1.95
+  },
+  "biggest_comeback": {
+    "match_id": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
+    "match_reference": "H1D-EH",
+    "opponent": "Villaggio Wivoc HS 2",
+    "date": "2026-11-28T16:30:00.000Z",
+    "set_number": 4,
+    "our_points": 25,
+    "opponent_points": 23,
+    "point_diff": 2,
+    "score": "25-23",
+    "won": true,
+    "players": [
+      {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      {
+        "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+        "name": "Bram Bruggink",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg"
+      },
+      {
+        "id": "780442ff-3630-4b38-afba-453548b21029",
+        "name": "Floris Willemsen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      },
+      {
+        "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+        "name": "Twan Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg"
+      },
+      {
+        "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+        "name": "Yannick Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg"
+      }
+    ],
+    "max_deficit": 5,
+    "max_deficit_score": "1-6",
+    "max_lead": 4,
+    "max_lead_score": "19-15",
+    "duration_seconds": 1751.1,
+    "duration_formatted": "29m 11s",
+    "points_played": 48,
+    "points_per_minute": 1.64
+  },
+  "biggest_choke": {
+    "match_id": "88ca09d0-986f-4c84-bcc2-bf181d4e3898",
+    "match_reference": "H1D-EJ",
+    "opponent": "Elite/Dynamo HS 1",
+    "date": "2026-10-03T15:30:00.000Z",
+    "set_number": 4,
+    "our_points": 19,
+    "opponent_points": 25,
+    "point_diff": -6,
+    "score": "19-25",
+    "won": false,
+    "players": [
+      {
+        "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+        "name": "Bram Bruggink",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg"
+      },
+      {
+        "id": "25a1545b-a449-4970-9ceb-a2772b787fe5",
+        "name": "Daan Zanting",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CKN3J5V.jpg"
+      },
+      {
+        "id": "318f90a0-bf87-4224-bed9-9f9aa44569c4",
+        "name": "Loek van Veldhuizen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CND7F3Y.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      },
+      {
+        "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+        "name": "Twan Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg"
+      },
+      {
+        "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+        "name": "Yannick Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg"
+      }
+    ],
+    "max_deficit": 7,
+    "max_deficit_score": "16-23",
+    "max_lead": 7,
+    "max_lead_score": "11-4",
+    "duration_seconds": 1410.0,
+    "duration_formatted": "23m 30s",
+    "points_played": 44,
+    "points_per_minute": 1.87
+  },
+  "fastest_set": {
+    "match_id": "6d151178-d9a7-450e-8aec-b13bfc5d46f5",
+    "match_reference": "H1D-GE",
+    "opponent": "VIOS Eefde HS 2",
+    "date": "2026-10-17T16:00:00.000Z",
+    "set_number": 5,
+    "our_points": 15,
+    "opponent_points": 7,
+    "point_diff": 8,
+    "score": "15-7",
+    "won": true,
+    "players": [
+      {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      {
+        "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+        "name": "Bram Bruggink",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg"
+      },
+      {
+        "id": "25a1545b-a449-4970-9ceb-a2772b787fe5",
+        "name": "Daan Zanting",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CKN3J5V.jpg"
+      },
+      {
+        "id": "780442ff-3630-4b38-afba-453548b21029",
+        "name": "Floris Willemsen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg"
+      },
+      {
+        "id": "318f90a0-bf87-4224-bed9-9f9aa44569c4",
+        "name": "Loek van Veldhuizen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CND7F3Y.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      }
+    ],
+    "max_deficit": 1,
+    "max_deficit_score": "0-1",
+    "max_lead": 8,
+    "max_lead_score": "15-7",
+    "duration_seconds": 559.7,
+    "duration_formatted": "9m 20s",
+    "points_played": 22,
+    "points_per_minute": 2.36
+  },
+  "longest_set": {
+    "match_id": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
+    "match_reference": "H1D-EH",
+    "opponent": "Villaggio Wivoc HS 2",
+    "date": "2026-11-28T16:30:00.000Z",
+    "set_number": 4,
+    "our_points": 25,
+    "opponent_points": 23,
+    "point_diff": 2,
+    "score": "25-23",
+    "won": true,
+    "players": [
+      {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      {
+        "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+        "name": "Bram Bruggink",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg"
+      },
+      {
+        "id": "780442ff-3630-4b38-afba-453548b21029",
+        "name": "Floris Willemsen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      },
+      {
+        "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+        "name": "Twan Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg"
+      },
+      {
+        "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+        "name": "Yannick Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg"
+      }
+    ],
+    "max_deficit": 5,
+    "max_deficit_score": "1-6",
+    "max_lead": 4,
+    "max_lead_score": "19-15",
+    "duration_seconds": 1751.1,
+    "duration_formatted": "29m 11s",
+    "points_played": 48,
+    "points_per_minute": 1.64
+  },
+  "highest_tempo_set": {
+    "match_id": "6d151178-d9a7-450e-8aec-b13bfc5d46f5",
+    "match_reference": "H1D-GE",
+    "opponent": "VIOS Eefde HS 2",
+    "date": "2026-10-17T16:00:00.000Z",
+    "set_number": 1,
+    "our_points": 25,
+    "opponent_points": 16,
+    "point_diff": 9,
+    "score": "25-16",
+    "won": true,
+    "players": [
+      {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      {
+        "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+        "name": "Bram Bruggink",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg"
+      },
+      {
+        "id": "25a1545b-a449-4970-9ceb-a2772b787fe5",
+        "name": "Daan Zanting",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CKN3J5V.jpg"
+      },
+      {
+        "id": "780442ff-3630-4b38-afba-453548b21029",
+        "name": "Floris Willemsen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg"
+      },
+      {
+        "id": "318f90a0-bf87-4224-bed9-9f9aa44569c4",
+        "name": "Loek van Veldhuizen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CND7F3Y.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      }
+    ],
+    "max_deficit": 0,
+    "max_deficit_score": null,
+    "max_lead": 10,
+    "max_lead_score": "15-5",
+    "duration_seconds": 1022.8,
+    "duration_formatted": "17m 03s",
+    "points_played": 41,
+    "points_per_minute": 2.41
+  },
+  "lowest_tempo_set": {
+    "match_id": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
+    "match_reference": "H1D-EH",
+    "opponent": "Villaggio Wivoc HS 2",
+    "date": "2026-11-28T16:30:00.000Z",
+    "set_number": 4,
+    "our_points": 25,
+    "opponent_points": 23,
+    "point_diff": 2,
+    "score": "25-23",
+    "won": true,
+    "players": [
+      {
+        "id": "937fcb3a-4cdb-4c3e-9889-079c15939830",
+        "name": "Bowen de Haas",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMY3N9A.jpg"
+      },
+      {
+        "id": "d7cace20-80e2-4c93-9806-310b3734dd24",
+        "name": "Bram Bruggink",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMB7H8K.jpg"
+      },
+      {
+        "id": "780442ff-3630-4b38-afba-453548b21029",
+        "name": "Floris Willemsen",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNW7K1A.jpg"
+      },
+      {
+        "id": "fa5481d1-d9e3-4f45-8686-6dc9de48c274",
+        "name": "Steijn Kruger",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CNX6H9B.jpg"
+      },
+      {
+        "id": "df4c4d2a-87fc-4934-9b66-753923179379",
+        "name": "Twan Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6T1K.jpg"
+      },
+      {
+        "id": "4418a619-e7e7-4ce2-8bfc-f78ea7a0e752",
+        "name": "Yannick Bohmer",
+        "pasfoto": "https://assets.nevobo.nl/persoon/pasfoto/CMR6S5L.jpg"
+      }
+    ],
+    "max_deficit": 5,
+    "max_deficit_score": "1-6",
+    "max_lead": 4,
+    "max_lead_score": "19-15",
+    "duration_seconds": 1751.1,
+    "duration_formatted": "29m 11s",
+    "points_played": 48,
+    "points_per_minute": 1.64
+  },
+  "longest_match": {
+    "match_id": "88ca09d0-986f-4c84-bcc2-bf181d4e3898",
+    "match_reference": "H1D-EJ",
+    "opponent": "Elite/Dynamo HS 1",
+    "date": "2026-10-03T15:30:00.000Z",
+    "score": "2-3",
+    "duration_seconds": 6834.7,
+    "duration_formatted": "1h 53m 55s"
+  },
+  "shortest_match": {
+    "match_id": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
+    "match_reference": "BH1B20-BC",
+    "opponent": "Villaggio Wivoc HS 2",
+    "date": "2026-09-12T10:30:00.000Z",
+    "score": "3-0",
+    "duration_seconds": 3882.7,
+    "duration_formatted": "1h 04m 43s"
+  }
+}

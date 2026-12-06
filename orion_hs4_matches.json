@@ -1,0 +1,985 @@
+[
+  {
+    "id": "0d605ac1-4266-4011-9405-81c373c6f084",
+    "status": "FINISHED",
+    "reference": "BH1B20-CA",
+    "timestamp": "2026-09-10T18:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8f2r-hs-3",
+        "clubCode": "ckl8f2r",
+        "name": "Bovo HS 3",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F2R.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      0,
+      3
+    ],
+    "scoresheets": [
+      {
+        "id": "91156877-d105-4067-ad10-d7bb77af57e5",
+        "matchId": "0d605ac1-4266-4011-9405-81c373c6f084",
+        "isDemo": false,
+        "createdAt": "2026-09-10T18:31:42.177Z",
+        "currentSet": 3,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "b2473ffd-cb99-4759-addb-dd31d4777776",
+        "deviceName": "Mac OS/Safari van Pauline",
+        "userId": "73310",
+        "userName": "Merel Rougoor",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          20,
+          25
+        ],
+        "score": [
+          0,
+          3
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
+    "status": "FINISHED",
+    "reference": "BH1B20-BC",
+    "timestamp": "2026-09-12T10:30:00.000Z",
+    "location": {
+      "id": "sport-en-turnhal",
+      "name": "Sport en Turnhal",
+      "city": "Winterswijk",
+      "__typename": "Location"
+    },
+    "court": "1",
+    "teams": [
+      {
+        "id": "ckl8k39-hs-2",
+        "clubCode": "ckl8k39",
+        "name": "Villaggio Wivoc HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8K39.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      0,
+      3
+    ],
+    "scoresheets": [
+      {
+        "id": "72385655-042b-4731-8cdc-8d903d805bde",
+        "matchId": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
+        "isDemo": false,
+        "createdAt": "2026-09-12T10:12:50.688Z",
+        "currentSet": 3,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "54954dc9-a0f2-4966-ae19-e3c5aec0995b",
+        "deviceName": "Windows/Chrome van Nivard",
+        "userId": "81323",
+        "userName": "Nivard Koskamp",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          19,
+          25
+        ],
+        "score": [
+          0,
+          3
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "5516423a-39f9-42b2-8702-71c2d189f580",
+    "status": "FINISHED",
+    "reference": "H1D-EF",
+    "timestamp": "2026-09-26T15:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8m7j-hs-1",
+        "clubCode": "ckl8m7j",
+        "name": "Rivo HS 1",
+        "logo": null,
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      3,
+      2
+    ],
+    "scoresheets": [
+      {
+        "id": "62d562cb-370a-4f8d-9d47-5b8f597b50a2",
+        "matchId": "5516423a-39f9-42b2-8702-71c2d189f580",
+        "isDemo": false,
+        "createdAt": "2026-09-26T15:30:07.551Z",
+        "currentSet": 5,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "c406feaf-dd30-44d1-acb7-78e2b26cb502",
+        "deviceName": "Mac OS/Safari van Luuk",
+        "userId": "28035",
+        "userName": "Luuk Pasman",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          15,
+          13
+        ],
+        "score": [
+          3,
+          2
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "88ca09d0-986f-4c84-bcc2-bf181d4e3898",
+    "status": "FINISHED",
+    "reference": "H1D-EJ",
+    "timestamp": "2026-10-03T15:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8f6v-hs-1",
+        "clubCode": "ckl8f6v",
+        "name": "Elite/Dynamo HS 1",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F6V.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      2,
+      3
+    ],
+    "scoresheets": [
+      {
+        "id": "de57f9f4-83cc-41fc-8257-6594b3176f50",
+        "matchId": "88ca09d0-986f-4c84-bcc2-bf181d4e3898",
+        "isDemo": false,
+        "createdAt": "2026-10-03T15:25:47.879Z",
+        "currentSet": 5,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "4fb6307f-c663-413d-b6c8-248896bf37ca",
+        "deviceName": "Mac OS/Safari van Maarten",
+        "userId": "28035",
+        "userName": "Luuk Pasman",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          12,
+          15
+        ],
+        "score": [
+          2,
+          3
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "82ab30c3-be86-4078-bb7c-fc390289aa84",
+    "status": "FINISHED",
+    "reference": "H1D-DE",
+    "timestamp": "2026-10-10T14:00:00.000Z",
+    "location": {
+      "id": "de-beemd-lochem",
+      "name": "De Beemd",
+      "city": "Lochem",
+      "__typename": "Location"
+    },
+    "court": "3",
+    "teams": [
+      {
+        "id": "ckl8d9s-hs-1",
+        "clubCode": "ckl8d9s",
+        "name": "Avanti HS 1",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8D9S.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      4,
+      0
+    ],
+    "scoresheets": [
+      {
+        "id": "3a5345d7-b227-46cb-b0fd-d26c043bdb96",
+        "matchId": "82ab30c3-be86-4078-bb7c-fc390289aa84",
+        "isDemo": false,
+        "createdAt": "2026-10-10T15:31:24.524Z",
+        "currentSet": 4,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "314fc31b-493f-46f9-80ef-32b116e83633",
+        "deviceName": "iOS/Mobile Safari van Pieter Bas",
+        "userId": "104479",
+        "userName": "Pieter Bas ter Maat",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          25,
+          19
+        ],
+        "score": [
+          4,
+          0
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "6d151178-d9a7-450e-8aec-b13bfc5d46f5",
+    "status": "FINISHED",
+    "reference": "H1D-GE",
+    "timestamp": "2026-10-17T16:00:00.000Z",
+    "location": {
+      "id": "de-stuw",
+      "name": "De Stuw",
+      "city": "Eefde",
+      "__typename": "Location"
+    },
+    "court": "1",
+    "teams": [
+      {
+        "id": "ckl8d3m-hs-2",
+        "clubCode": "ckl8d3m",
+        "name": "VIOS Eefde HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8D3M.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      2,
+      3
+    ],
+    "scoresheets": [
+      {
+        "id": "de17594f-06ed-44a2-b950-4ce69b847298",
+        "matchId": "6d151178-d9a7-450e-8aec-b13bfc5d46f5",
+        "isDemo": false,
+        "createdAt": "2026-10-17T16:12:38.398Z",
+        "currentSet": 5,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "d21a7336-8eba-48c7-a568-5a488cd13b87",
+        "deviceName": "Android/Chrome van Dore",
+        "userId": "31031",
+        "userName": "Roy Muller",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          7,
+          15
+        ],
+        "score": [
+          2,
+          3
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "1b26efbc-2df1-4893-88a4-8b55ed1f6dc4",
+    "status": "FINISHED",
+    "reference": "H1D-EC",
+    "timestamp": "2026-10-31T16:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl9h13-hs-1",
+        "clubCode": "ckl9h13",
+        "name": "A.B.S. HS 1",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL9H13.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      3,
+      2
+    ],
+    "scoresheets": [
+      {
+        "id": "f18fc3f8-6fe3-4be7-8a99-fa561ee9e58b",
+        "matchId": "1b26efbc-2df1-4893-88a4-8b55ed1f6dc4",
+        "isDemo": false,
+        "createdAt": "2026-10-31T16:33:42.699Z",
+        "currentSet": 5,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "c406feaf-dd30-44d1-acb7-78e2b26cb502",
+        "deviceName": "Mac OS/Safari van Luuk",
+        "userId": "28035",
+        "userName": "Luuk Pasman",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          15,
+          11
+        ],
+        "score": [
+          3,
+          2
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "a150f1d8-6925-4394-a0f4-948bec269d3d",
+    "status": "FINISHED",
+    "reference": "H1D-BE",
+    "timestamp": "2026-11-04T20:00:00.000Z",
+    "location": {
+      "id": "stationsplein",
+      "name": "Stationsplein",
+      "city": "Aalten",
+      "__typename": "Location"
+    },
+    "court": "3",
+    "teams": [
+      {
+        "id": "ckl8f2r-hs-3",
+        "clubCode": "ckl8f2r",
+        "name": "Bovo HS 3",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F2R.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      4,
+      0
+    ],
+    "scoresheets": [
+      {
+        "id": "123a298d-e4dc-4670-be09-b3a60e6243a5",
+        "matchId": "a150f1d8-6925-4394-a0f4-948bec269d3d",
+        "isDemo": false,
+        "createdAt": "2026-11-04T20:04:52.313Z",
+        "currentSet": 4,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "8c652066-387f-497d-8d48-1fb7e1f5ddca",
+        "deviceName": " Bovo",
+        "userId": "89883",
+        "userName": "Mauro Klein Gunnewiek",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          25,
+          17
+        ],
+        "score": [
+          4,
+          0
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "51cb8fc0-5dda-4b06-b9a1-eee90d837f78",
+    "status": "FINISHED",
+    "reference": "H1D-EA",
+    "timestamp": "2026-11-14T16:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8f2r-hs-2",
+        "clubCode": "ckl8f2r",
+        "name": "Bovo HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F2R.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      2,
+      3
+    ],
+    "scoresheets": [
+      {
+        "id": "38af06bc-2504-48b9-9602-ff41a60aeb5b",
+        "matchId": "51cb8fc0-5dda-4b06-b9a1-eee90d837f78",
+        "isDemo": false,
+        "createdAt": "2026-11-14T16:32:43.186Z",
+        "currentSet": 5,
+        "status": "FINISHED",
+        "isAborted": false,
+        "deviceId": "4fb6307f-c663-413d-b6c8-248896bf37ca",
+        "deviceName": "Mac OS/Safari van Maarten",
+        "userId": "28035",
+        "userName": "Luuk Pasman",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          10,
+          15
+        ],
+        "score": [
+          2,
+          3
+        ],
+        "__typename": "ScoresheetReference"
+      },
+      {
+        "id": "990c2c74-0326-40f9-a9a8-954d6930a77e",
+        "matchId": "51cb8fc0-5dda-4b06-b9a1-eee90d837f78",
+        "isDemo": false,
+        "createdAt": "2026-11-15T15:11:24.447Z",
+        "currentSet": 5,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "5946a50f-816f-40c7-8507-360c870a32c1",
+        "deviceName": "Legion Luuk",
+        "userId": "28035",
+        "userName": "Luuk Pasman",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          10,
+          15
+        ],
+        "score": [
+          2,
+          3
+        ],
+        "__typename": "ScoresheetReference"
+      },
+      {
+        "id": "bf7b007f-f091-41f5-ba72-12f53e6e9151",
+        "matchId": "51cb8fc0-5dda-4b06-b9a1-eee90d837f78",
+        "isDemo": false,
+        "createdAt": "2026-12-06T09:28:46.456Z",
+        "currentSet": 5,
+        "status": "FINISHED",
+        "isAborted": false,
+        "deviceId": "43f7e49b-2ccc-4c08-8f8d-6f3610d1fd35",
+        "deviceName": "Windows/Chrome van Tijs",
+        "userId": "98430",
+        "userName": "Tijs Wouters",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          10,
+          15
+        ],
+        "score": [
+          2,
+          3
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "cbd3fca0-942d-4573-9be0-75a69f3215fa",
+    "status": "FINISHED",
+    "reference": "H1D-IE",
+    "timestamp": "2026-11-21T13:30:00.000Z",
+    "location": {
+      "id": "den-elshof-groenlo",
+      "name": "Den Elshof",
+      "city": "Groenlo",
+      "__typename": "Location"
+    },
+    "court": "2",
+    "teams": [
+      {
+        "id": "ckl8f9y-hs-2",
+        "clubCode": "ckl8f9y",
+        "name": "Grol HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F9Y.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      3,
+      1
+    ],
+    "scoresheets": [
+      {
+        "id": "7a32ecbd-0339-415e-9347-c213da81741b",
+        "matchId": "cbd3fca0-942d-4573-9be0-75a69f3215fa",
+        "isDemo": false,
+        "createdAt": "2026-11-21T13:39:38.579Z",
+        "currentSet": 4,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "073023c2-9324-4315-844d-8546ab416f69",
+        "deviceName": "Android/Chrome van Bram",
+        "userId": "20848",
+        "userName": "Bianca Krabbenborg-Harbers",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          25,
+          15
+        ],
+        "score": [
+          3,
+          1
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
+    "status": "FINISHED",
+    "reference": "H1D-EH",
+    "timestamp": "2026-11-28T16:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8k39-hs-2",
+        "clubCode": "ckl8k39",
+        "name": "Villaggio Wivoc HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8K39.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": [
+      3,
+      1
+    ],
+    "scoresheets": [
+      {
+        "id": "165a8b3c-83c2-40d3-9def-c8e5d3d8ab23",
+        "matchId": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
+        "isDemo": false,
+        "createdAt": "2026-11-28T16:32:02.507Z",
+        "currentSet": 4,
+        "status": "CLOSED",
+        "isAborted": false,
+        "deviceId": "c406feaf-dd30-44d1-acb7-78e2b26cb502",
+        "deviceName": "Mac OS/Safari van Luuk",
+        "userId": "28035",
+        "userName": "Luuk Pasman",
+        "reasonNotPlayed": null,
+        "currentSetScore": [
+          25,
+          23
+        ],
+        "score": [
+          3,
+          1
+        ],
+        "__typename": "ScoresheetReference"
+      }
+    ],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "76fb8262-671d-4009-a93c-757e95ce8944",
+    "status": "PLANNED",
+    "reference": "H1D-JE",
+    "timestamp": "2027-01-15T19:30:00.000Z",
+    "location": {
+      "id": "t-spilbroek-neede",
+      "name": "'t Spilbroek",
+      "city": "Neede",
+      "__typename": "Location"
+    },
+    "court": "1",
+    "teams": [
+      {
+        "id": "ckl8f6v-hs-1",
+        "clubCode": "ckl8f6v",
+        "name": "Elite/Dynamo HS 1",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F6V.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "6cd306a5-bc51-4fe8-b733-4a15e6f69a96",
+    "status": "PLANNED",
+    "reference": "H1D-ED",
+    "timestamp": "2027-01-30T16:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8d9s-hs-1",
+        "clubCode": "ckl8d9s",
+        "name": "Avanti HS 1",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8D9S.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "70e2b72f-5273-4e62-bc5b-08705d75decd",
+    "status": "PLANNED",
+    "reference": "H1D-CE",
+    "timestamp": "2027-02-05T20:15:00.000Z",
+    "location": {
+      "id": "de-uutvlog",
+      "name": "De Uutvlog",
+      "city": "Bathmen",
+      "__typename": "Location"
+    },
+    "court": "3",
+    "teams": [
+      {
+        "id": "ckl9h13-hs-1",
+        "clubCode": "ckl9h13",
+        "name": "A.B.S. HS 1",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL9H13.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "ff87706b-33ca-4565-8598-356e79d6780a",
+    "status": "PLANNED",
+    "reference": "H1D-EB",
+    "timestamp": "2027-02-13T16:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8f2r-hs-3",
+        "clubCode": "ckl8f2r",
+        "name": "Bovo HS 3",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F2R.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "d5c1cb5e-5dec-4497-9c7e-c3e02173851c",
+    "status": "PLANNED",
+    "reference": "H1D-AE",
+    "timestamp": "2027-03-10T20:00:00.000Z",
+    "location": {
+      "id": "stationsplein",
+      "name": "Stationsplein",
+      "city": "Aalten",
+      "__typename": "Location"
+    },
+    "court": "2",
+    "teams": [
+      {
+        "id": "ckl8f2r-hs-2",
+        "clubCode": "ckl8f2r",
+        "name": "Bovo HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F2R.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "e7cb4a3e-1ad2-4526-b6b5-6241aaf400f5",
+    "status": "PLANNED",
+    "reference": "H1D-EI",
+    "timestamp": "2027-03-20T16:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8f9y-hs-2",
+        "clubCode": "ckl8f9y",
+        "name": "Grol HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8F9Y.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "43473e1d-0251-40b5-9a1b-b994f8f97630",
+    "status": "PLANNED",
+    "reference": "H1D-HE",
+    "timestamp": "2027-04-03T10:30:00.000Z",
+    "location": {
+      "id": "sport-en-turnhal",
+      "name": "Sport en Turnhal",
+      "city": "Winterswijk",
+      "__typename": "Location"
+    },
+    "court": "1",
+    "teams": [
+      {
+        "id": "ckl8k39-hs-2",
+        "clubCode": "ckl8k39",
+        "name": "Villaggio Wivoc HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8K39.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "02c18412-08d7-4e95-8ca8-77efce37eb6d",
+    "status": "PLANNED",
+    "reference": "H1D-EG",
+    "timestamp": "2027-04-10T15:30:00.000Z",
+    "location": {
+      "id": "topsporthal-achterhoek",
+      "name": "Topsporthal Achterhoek",
+      "city": "Doetinchem",
+      "__typename": "Location"
+    },
+    "court": "CC",
+    "teams": [
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8d3m-hs-2",
+        "clubCode": "ckl8d3m",
+        "name": "VIOS Eefde HS 2",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8D3M.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  },
+  {
+    "id": "d16c7fe8-8d5e-45f9-9b68-7b0e31061969",
+    "status": "PLANNED",
+    "reference": "H1D-FE",
+    "timestamp": "2027-04-17T16:00:00.000Z",
+    "location": {
+      "id": "dorpsaccommodatie-rietmolen-rietmolen",
+      "name": "Dorpsaccommodatie Rietmolen",
+      "city": "Rietmolen",
+      "__typename": "Location"
+    },
+    "court": "1",
+    "teams": [
+      {
+        "id": "ckl8m7j-hs-1",
+        "clubCode": "ckl8m7j",
+        "name": "Rivo HS 1",
+        "logo": null,
+        "__typename": "TeamReference"
+      },
+      {
+        "id": "ckl8h2x-hs-4",
+        "clubCode": "ckl8h2x",
+        "name": "Rensa Family Orion HS 4",
+        "logo": "https://assets.nevobo.nl/organisatie/logo/CKL8H2X.jpg",
+        "__typename": "TeamReference"
+      }
+    ],
+    "result": null,
+    "scoresheets": [],
+    "__typename": "MatchReference"
+  }
+]
