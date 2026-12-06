@@ -4,6 +4,7 @@ import { musicPlayer } from './utils/music'
 import {
   BestServersSlide,
   BestWorstSetSlide,
+  CalendarSlide,
   ComebackChokeSlide,
   IntroSlide,
   LocationsSlide,
@@ -14,6 +15,7 @@ import {
   ServeStreaksSlide,
   SetTempoSlide,
   SquadSlide,
+  TeamPlayTimeSlide,
   TopPointsSlide,
   TotalsSlide,
 } from './components/Slides'
@@ -21,18 +23,20 @@ import './App.css'
 
 const SLIDE_DEFINITIONS = [
   { id: 'intro', theme: 'theme-emerald', render: (s) => <IntroSlide stats={s} /> },
-  { id: 'totals', theme: 'theme-violet', render: (s) => <TotalsSlide stats={s} /> },
+  { id: 'calendar', theme: 'theme-violet', render: (s) => <CalendarSlide stats={s} /> },
+  { id: 'totals', theme: 'theme-violet', render: (s, _restart, active) => <TotalsSlide stats={s} active={active} /> },
+  { id: 'play-time', theme: 'theme-ocean', render: (s, _restart, active) => <TeamPlayTimeSlide stats={s} active={active} /> },
   { id: 'squad', theme: 'theme-ocean', render: (s) => <SquadSlide stats={s} /> },
   { id: 'opponents', theme: 'theme-teal', render: (s) => <OpponentsSlide stats={s} /> },
   { id: 'locations', theme: 'theme-lime', render: (s) => <LocationsSlide stats={s} /> },
-  { id: 'top-points', theme: 'theme-sunset', render: (s) => <TopPointsSlide stats={s} /> },
-  { id: 'best-servers', theme: 'theme-indigo', render: (s) => <BestServersSlide stats={s} /> },
-  { id: 'serve-streaks', theme: 'theme-electric', render: (s) => <ServeStreaksSlide stats={s} /> },
-  { id: 'losing-streaks', theme: 'theme-crimson', render: (s) => <LosingStreaksSlide stats={s} /> },
+  { id: 'top-points', theme: 'theme-sunset', render: (s, _restart, active) => <TopPointsSlide stats={s} active={active} /> },
+  { id: 'best-servers', theme: 'theme-indigo', render: (s, _restart, active) => <BestServersSlide stats={s} active={active} /> },
+  { id: 'serve-streaks', theme: 'theme-electric', render: (s, _restart, active) => <ServeStreaksSlide stats={s} active={active} /> },
+  { id: 'losing-streaks', theme: 'theme-crimson', render: (s, _restart, active) => <LosingStreaksSlide stats={s} active={active} /> },
   { id: 'best-worst', theme: 'theme-amber', render: (s) => <BestWorstSetSlide stats={s} /> },
   { id: 'comeback-choke', theme: 'theme-magenta', render: (s) => <ComebackChokeSlide stats={s} /> },
-  { id: 'tempo', theme: 'theme-cyan', render: (s) => <SetTempoSlide stats={s} /> },
-  { id: 'match-duration', theme: 'theme-violet', render: (s) => <MatchDurationSlide stats={s} /> },
+  { id: 'tempo', theme: 'theme-cyan', render: (s, _restart, active) => <SetTempoSlide stats={s} active={active} /> },
+  { id: 'match-duration', theme: 'theme-violet', render: (s, _restart, active) => <MatchDurationSlide stats={s} active={active} /> },
   {
     id: 'outro',
     theme: 'theme-emerald',
@@ -56,23 +60,12 @@ export default function App() {
     scrollToSlide(0)
   }, [scrollToSlide])
 
-  // Start background music on first user interaction (browser autoplay policy)
+  // Start the soundtrack when the story reaches its second slide.
   useEffect(() => {
-    const startOnGesture = () => {
-      if (!musicPlayer.isPlaying) {
-        musicPlayer.start()
-      }
-      window.removeEventListener('pointerdown', startOnGesture)
-      window.removeEventListener('keydown', startOnGesture)
-    }
-    window.addEventListener('pointerdown', startOnGesture, { passive: true })
-    window.addEventListener('keydown', startOnGesture, { passive: true })
-    return () => {
-      window.removeEventListener('pointerdown', startOnGesture)
-      window.removeEventListener('keydown', startOnGesture)
-      musicPlayer.stop()
-    }
-  }, [])
+    if (activeIndex >= 1) musicPlayer.start()
+  }, [activeIndex])
+
+  useEffect(() => () => musicPlayer.stop(), [])
 
   // Track currently visible slide for vertical progress indicator
   useEffect(() => {
@@ -80,17 +73,27 @@ export default function App() {
     if (!container) return
 
     const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            const idx = Number(entry.target.dataset.slideIndex)
-            if (!Number.isNaN(idx)) {
-              setActiveIndex(idx)
-            }
+      () => {
+        const rootRect = container.getBoundingClientRect()
+        let mostVisibleIndex = 0
+        let mostVisibleHeight = -1
+        let closestTop = Number.POSITIVE_INFINITY
+
+        slideRefs.current.forEach((element, index) => {
+          if (!element) return
+          const rect = element.getBoundingClientRect()
+          const visibleHeight = Math.max(0, Math.min(rect.bottom, rootRect.bottom) - Math.max(rect.top, rootRect.top))
+          const topDistance = Math.abs(rect.top - rootRect.top)
+          if (visibleHeight > mostVisibleHeight || (visibleHeight === mostVisibleHeight && topDistance < closestTop)) {
+            mostVisibleIndex = index
+            mostVisibleHeight = visibleHeight
+            closestTop = topDistance
           }
-        }
+        })
+
+        setActiveIndex(mostVisibleIndex)
       },
-      { root: container, threshold: 0.6 },
+      { root: container, threshold: 0.01 },
     )
 
     slideRefs.current.forEach((el) => {
@@ -139,13 +142,13 @@ export default function App() {
               slideRefs.current[idx] = el
             }}
             data-slide-index={idx}
-            className={`story-slide ${slide.theme}`}
+            className={`story-slide ${slide.theme} ${idx === activeIndex ? 'is-active' : ''}`}
           >
             <div className="story-card">
               <div className="slide-counter">
                 {idx + 1} / {SLIDE_DEFINITIONS.length}
               </div>
-              {slide.render(stats, restart)}
+              {slide.render(stats, restart, idx === activeIndex)}
             </div>
           </section>
         ))}

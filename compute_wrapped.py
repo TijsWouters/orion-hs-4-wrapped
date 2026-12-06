@@ -820,6 +820,11 @@ def compute_wrapped_stats(
     shortest_match = min(match_durations, key=lambda m: m["duration_seconds"], default=None)
 
     finished_match_ids = {m.get("id") for m in finished_team_matches if m.get("id")}
+    match_dates = sorted({
+        parsed.date().isoformat()
+        for match in finished_team_matches
+        if (parsed := _parse_iso_timestamp(match.get("timestamp"))) is not None
+    })
     matches_with_point_data = rally_point_matches | fallback_point_matches
     score_data_coverage = {
         "total_finished_matches": len(finished_match_ids),
@@ -833,6 +838,7 @@ def compute_wrapped_stats(
     return {
         "team": team_info,
         "matches_analyzed": len(finished_match_ids or {d["match_id"] for d in match_durations}),
+        "match_dates": match_dates,
         "match_results": {
             "matches_played": len(finished_match_ids),
             "wins": match_wins,

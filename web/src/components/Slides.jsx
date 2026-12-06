@@ -1,16 +1,51 @@
+import { useEffect, useState } from 'react'
 import { PlayerAvatar } from './PlayerAvatar'
 
-function formatDateNL(iso) {
-  if (!iso) return ''
-  try {
-    return new Date(iso).toLocaleDateString('nl-NL', {
-      day: 'numeric',
-      month: 'short',
-    })
-  } catch {
-    return ''
-  }
+const defaultNumberFormat = (value) => Math.round(value).toLocaleString('nl-NL')
+
+function CountUp({ value, active, format = defaultNumberFormat }) {
+  const [current, setCurrent] = useState(0)
+  const finalValue = format(value)
+
+  useEffect(() => {
+    if (!active) {
+      setCurrent(value)
+      return undefined
+    }
+
+    const duration = 1700
+    let frameId
+    let startTime
+    setCurrent(0)
+
+    const tick = (timestamp) => {
+      if (startTime === undefined) startTime = timestamp
+      const progress = Math.min((timestamp - startTime) / duration, 1)
+      const eased = 1 - (1 - progress) ** 4
+      setCurrent(value * eased)
+      if (progress < 1) frameId = requestAnimationFrame(tick)
+    }
+
+    frameId = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(frameId)
+  }, [active, value, format])
+
+  return <span className="count-up" aria-label={finalValue}>{format(current)}</span>
 }
+
+function formatPlayTime(seconds) {
+  const totalSeconds = Math.round(seconds)
+  const hours = Math.floor(totalSeconds / 3600)
+  const minutes = Math.floor((totalSeconds % 3600) / 60)
+  const remainingSeconds = totalSeconds % 60
+  return [hours > 0 ? `${hours}h` : '', minutes > 0 || hours > 0 ? `${minutes}m` : '', `${remainingSeconds}s`]
+    .filter(Boolean)
+    .join(' ')
+}
+
+const formatPercent = (value) => `${Number(value).toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`
+const formatTempo = (value) => Number(value).toLocaleString('nl-NL', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+const revealStyle = (index) => ({ '--reveal-delay': `${Math.min(index, 12) * 42}ms` })
 
 export function IntroSlide({ stats }) {
   return (
@@ -31,11 +66,76 @@ export function IntroSlide({ stats }) {
   )
 }
 
-export function TotalsSlide({ stats }) {
-  const scoreCoverage = stats.score_data_coverage
+export function CalendarSlide({ stats }) {
+  const weekdays = ['ma', 'di', 'wo', 'do', 'vr', 'za', 'zo']
+  const matchDates = new Set(stats.match_dates || [])
+  const dateParts = [...matchDates]
+    .map((date) => date.split('-').map(Number))
+    .filter(([year, month, day]) => year && month && day)
+    .sort(([yearA, monthA, dayA], [yearB, monthB, dayB]) =>
+      yearA - yearB || monthA - monthB || dayA - dayB,
+    )
+
+  const startYear = dateParts[0]?.[0]
+  const startMonth = dateParts[0]?.[1] - 1
+  const months = startYear === undefined
+    ? []
+    : Array.from({ length: 4 }, (_, index) => {
+        const absoluteMonth = startMonth + index
+        const year = startYear + Math.floor(absoluteMonth / 12)
+        const month = absoluteMonth % 12
+        const firstWeekday = (new Date(year, month, 1).getDay() + 6) % 7
+        const daysInMonth = new Date(year, month + 1, 0).getDate()
+        return { year, month, firstWeekday, daysInMonth }
+      })
+
+  return (
+    <div className="slide-content">
+      <span className="eyebrow">JULLIE SEIZOENSKALENDER</span>
+      <h2 className="slide-heading">Elke speeldag heeft z’n moment</h2>
+      <div className="calendar-grid">
+        {months.map(({ year, month, firstWeekday, daysInMonth }, monthIndex) => {
+          const monthName = new Date(year, month, 1).toLocaleDateString('nl-NL', { month: 'long' })
+          return (
+            <section
+              key={`${year}-${month}`}
+              className="calendar-month reveal-item"
+              style={revealStyle(monthIndex)}
+              aria-label={`${monthName} ${year}`}
+            >
+              <h3 className="calendar-month-title">{monthName} <span>{year}</span></h3>
+              <div className="calendar-weekdays" aria-hidden="true">
+                {weekdays.map((weekday) => <span key={weekday}>{weekday}</span>)}
+              </div>
+              <div className="calendar-days">
+                {Array.from({ length: firstWeekday }, (_, index) => (
+                  <span key={`blank-${index}`} className="calendar-day calendar-day-empty" />
+                ))}
+                {Array.from({ length: daysInMonth }, (_, index) => {
+                  const day = index + 1
+                  const date = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`
+                  const hasMatch = matchDates.has(date)
+                  return (
+                    <span
+                      key={date}
+                      className={`calendar-day${hasMatch ? ' calendar-match-day' : ''}`}
+                      aria-label={hasMatch ? `Wedstrijd op ${day} ${monthName}` : undefined}
+                    >
+                      {day}
+                    </span>
+                  )
+                })}
+              </div>
+            </section>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+export function TotalsSlide({ stats, active }) {
   const matchResults = stats.match_results
-  const fallbackMatches = scoreCoverage?.matches_with_fallback_scores || 0
-  const unavailableMatches = scoreCoverage?.matches_without_point_scores || 0
   const winPct =
     stats.total_points_played > 0
       ? ((stats.total_points_won / stats.total_points_played) * 100).toFixed(1).replace('.', ',')
@@ -48,7 +148,9 @@ export function TotalsSlide({ stats }) {
   return (
     <div className="slide-content slide-center">
       <span className="eyebrow">IN HET VELD</span>
-      <div className="big-stat">{stats.total_points_played.toLocaleString('nl-NL')}</div>
+      <div className="big-stat">
+        <CountUp value={stats.total_points_played} active={active} />
+      </div>
       <h2 className="slide-heading">punten hebben jullie samen gespeeld.</h2>
       <p className="story-copy">
         Elke pass, set-up en smash telde mee. Van die rally&apos;s pakten jullie er{' '}
@@ -71,25 +173,19 @@ export function TotalsSlide({ stats }) {
         </div>
       </div>
 
-      {(fallbackMatches > 0 || unavailableMatches > 0) && (
-        <p className="score-coverage-note">
-          {fallbackMatches > 0 && (
-            <>
-              Van {fallbackMatches} wedstrijd(en) zonder rallylog zijn bekende setstanden meegenomen
-              en toegekend aan iedere speler die als gespeeld staat geregistreerd.
-            </>
-          )}
-          {fallbackMatches > 0 && unavailableMatches > 0 ? ' ' : ''}
-          {unavailableMatches > 0 && (
-            <>{unavailableMatches} wedstrijd(en) hadden geen puntenscore beschikbaar.</>
-          )}
-        </p>
-      )}
+    </div>
+  )
+}
 
-      <div className="stat-callout">
-        <div className="callout-label">Zuivere tijd tussen eerste en laatste punt</div>
-        <div className="callout-value">{stats.total_time_on_court.formatted}</div>
+export function TeamPlayTimeSlide({ stats, active }) {
+  return (
+    <div className="slide-content slide-center">
+      <span className="eyebrow">SAMEN OP HET VELD</span>
+      <div className="big-stat big-stat-time">
+        <CountUp value={stats.total_time_on_court.seconds} active={active} format={formatPlayTime} />
       </div>
+      <h2 className="slide-heading">aan speeltijd dit seizoen.</h2>
+      <p className="story-copy">Elke minuut bracht jullie dichter bij een nieuw punt.</p>
     </div>
   )
 }
@@ -107,19 +203,12 @@ export function SquadSlide({ stats }) {
     <div className="slide-content">
       <span className="eyebrow">DE SELECTIE</span>
       <h2 className="slide-heading">Dit zijn de {players.length} gezichten van dit seizoen.</h2>
-      <p className="story-copy">
-        Inclusief onze libero&apos;s en met alle rugnummers waarin jullie dit seizoen hebben geschitterd.
-      </p>
 
       <div className="squad-grid">
-        {sorted.map((p) => (
-          <div key={p.id} className="squad-card">
+        {sorted.map((p, idx) => (
+          <div key={p.id} className="squad-card reveal-item" style={revealStyle(idx)}>
             <PlayerAvatar name={p.name} pasfoto={p.pasfoto} size={74} />
             <div className="squad-name">{p.name}</div>
-            <div className="squad-meta">
-              {p.numbers?.length > 0 ? `#${p.numbers.join(', #')}` : 'Nr. —'}
-              {p.is_libero ? ' • Libero' : ''}
-            </div>
           </div>
         ))}
       </div>
@@ -129,13 +218,16 @@ export function SquadSlide({ stats }) {
 
 export function OpponentsSlide({ stats }) {
   const images = stats.opponent_images || []
+  const [imageRevealDelays] = useState(() =>
+    images.map(() => `${Math.floor(Math.random() * 1400)}ms`),
+  )
 
   return (
     <div className="slide-content">
       <span className="eyebrow">AAN DE OVERKANT</span>
       <h2 className="slide-heading">Iedereen die jullie tegenover je hadden</h2>
       <p className="story-copy">
-        Al deze {images.length} spelers en coaches probeerden jullie dit seizoen te stoppen.
+        Dit seizoen stonden deze spelers en coaches aan de overkant van het net.
       </p>
       <div className="opponents-grid">
         {images.map((url, idx) => (
@@ -143,7 +235,8 @@ export function OpponentsSlide({ stats }) {
             key={`${url}-${idx}`}
             src={url}
             alt=""
-            className="opponent-avatar"
+            className="opponent-avatar reveal-item"
+            style={{ '--reveal-delay': imageRevealDelays[idx] }}
             loading="lazy"
           />
         ))}
@@ -190,8 +283,7 @@ export function LocationsSlide({ stats }) {
       <span className="eyebrow">OP DE KAART</span>
       <h2 className="slide-heading">Dit seizoen trokken jullie door de regio</h2>
       <p className="story-copy">
-        {locations.length} {locations.length === 1 ? 'speelstad' : 'speelsteden'} bezocht.
-        De cijfers op de kaart geven het aantal wedstrijden per stad aan.
+        Wedstrijden in {locations.length} verschillende {locations.length === 1 ? 'speelstad' : 'speelsteden'}.
       </p>
 
       {mapped.length > 0 ? (
@@ -225,10 +317,6 @@ export function LocationsSlide({ stats }) {
             const radius = Math.min(20, 10 + Math.sqrt(location.match_count) * 2)
             return (
               <g key={`${location.city}-${location.longitude}`}>
-                <title>
-                  {location.city}: {location.match_count} {location.match_count === 1 ? 'wedstrijd' : 'wedstrijden'}
-                  {location.venues?.length ? ` — ${location.venues.join(', ')}` : ''}
-                </title>
                 <circle cx={x} cy={y} r={radius + 7} className="map-marker-halo" />
                 <circle cx={x} cy={y} r={radius} className="map-marker" />
                 <text x={x} y={y + 5} textAnchor="middle" className="map-marker-count">
@@ -242,24 +330,14 @@ export function LocationsSlide({ stats }) {
           })}
         </svg>
       ) : (
-        <div className="locations-empty">Er zijn geen steden met kaartcoördinaten beschikbaar.</div>
+        <div className="locations-empty">Geen speelsteden gevonden.</div>
       )}
 
-      <div className="locations-list">
-        {locations.map((location) => (
-          <div className="location-chip" key={location.city}>
-            <span className="location-dot" />
-            <span>{location.city}</span>
-            <strong>{location.match_count}×</strong>
-          </div>
-        ))}
-      </div>
-      <p className="map-footnote">Markers staan bij benaderde stadscentra, niet bij de exacte sporthal.</p>
     </div>
   )
 }
 
-export function TopPointsSlide({ stats }) {
+export function TopPointsSlide({ stats, active }) {
   const top5 = (stats.most_points_played || []).slice(0, 5)
   const maxPts = top5[0]?.points_played || 1
 
@@ -272,13 +350,13 @@ export function TopPointsSlide({ stats }) {
       </p>
       <div className="ranked-list">
         {top5.map((p, idx) => (
-          <div key={p.id} className="ranked-row">
+          <div key={p.id} className="ranked-row reveal-item" style={revealStyle(idx)}>
             <span className="rank-num">{idx + 1}</span>
             <PlayerAvatar name={p.name} pasfoto={p.pasfoto} size={44} />
             <div className="ranked-body">
               <div className="ranked-top">
                 <span className="ranked-name">{p.name}</span>
-                <span className="ranked-val">{p.points_played.toLocaleString('nl-NL')} pnt</span>
+                <span className="ranked-val"><CountUp value={p.points_played} active={active} /> pnt</span>
               </div>
               <div className="mini-bar">
                 <div
@@ -294,7 +372,7 @@ export function TopPointsSlide({ stats }) {
   )
 }
 
-export function BestServersSlide({ stats }) {
+export function BestServersSlide({ stats, active }) {
   const servers = (stats.best_servers || []).slice(0, 5)
 
   return (
@@ -306,13 +384,13 @@ export function BestServersSlide({ stats }) {
       </p>
       <div className="ranked-list">
         {servers.map((s, idx) => (
-          <div key={s.id} className="ranked-row">
+          <div key={s.id} className="ranked-row reveal-item" style={revealStyle(idx)}>
             <span className="rank-num">{idx + 1}</span>
             <PlayerAvatar name={s.name} pasfoto={s.pasfoto} size={44} />
             <div className="ranked-body">
               <div className="ranked-top">
                 <span className="ranked-name">{s.name}</span>
-                <span className="streak-pill">{String(s.win_pct).replace('.', ',')}%</span>
+                <span className="streak-pill"><CountUp value={s.win_pct} active={active} format={formatPercent} /></span>
               </div>
               <div className="ranked-sub">
                 {s.serves_won} van de {s.serves_total} rally&apos;s gewonnen op eigen service
@@ -325,7 +403,7 @@ export function BestServersSlide({ stats }) {
   )
 }
 
-export function ServeStreaksSlide({ stats }) {
+export function ServeStreaksSlide({ stats, active }) {
   const streaks = stats.top_5_longest_serve_streaks || []
 
   return (
@@ -337,17 +415,15 @@ export function ServeStreaksSlide({ stats }) {
       </p>
       <div className="ranked-list">
         {streaks.map((s, idx) => (
-          <div key={`${s.match_id}-${s.set_number}-${s.score_from}-${idx}`} className="ranked-row">
+          <div key={`${s.match_id}-${s.set_number}-${s.score_from}-${idx}`} className="ranked-row reveal-item" style={revealStyle(idx)}>
             <span className="rank-num">{idx + 1}</span>
             <PlayerAvatar name={s.player?.name} pasfoto={s.player?.pasfoto} size={44} />
             <div className="ranked-body">
               <div className="ranked-top">
                 <span className="ranked-name">{s.player?.name}</span>
-                <span className="streak-pill">{s.streak} op rij</span>
+                <span className="streak-pill"><CountUp value={s.streak} active={active} /> op rij</span>
               </div>
-              <div className="ranked-sub">
-                tegen {s.opponent} &bull; Set {s.set_number} ({s.score_from} → {s.score_to}) &bull; {formatDateNL(s.date)}
-              </div>
+              <div className="ranked-sub">Tegen {s.opponent} · set {s.set_number}</div>
             </div>
           </div>
         ))}
@@ -356,7 +432,7 @@ export function ServeStreaksSlide({ stats }) {
   )
 }
 
-export function LosingStreaksSlide({ stats }) {
+export function LosingStreaksSlide({ stats, active }) {
   const streaks = stats.top_5_longest_losing_streaks || []
 
   return (
@@ -368,34 +444,18 @@ export function LosingStreaksSlide({ stats }) {
       </p>
       <div className="ranked-list">
         {streaks.map((s, idx) => (
-          <div key={`${s.match_id}-${s.set_number}-${s.score_from}-${idx}`} className="ranked-row">
+          <div key={`${s.match_id}-${s.set_number}-${s.score_from}-${idx}`} className="ranked-row reveal-item" style={revealStyle(idx)}>
             <span className="rank-num">{idx + 1}</span>
             <div className="ranked-body">
               <div className="ranked-top">
                 <span className="ranked-name">tegen {s.opponent}</span>
-                <span className="streak-pill streak-pill-bad">-{s.streak} pnt</span>
+                <span className="streak-pill streak-pill-bad">-<CountUp value={s.streak} active={active} /> pnt</span>
               </div>
-              <div className="ranked-sub">
-                Set {s.set_number} &bull; van {s.score_from} naar {s.score_to} &bull; {formatDateNL(s.date)}
-              </div>
+              <div className="ranked-sub">Set {s.set_number}</div>
             </div>
           </div>
         ))}
       </div>
-    </div>
-  )
-}
-
-function SetPlayersChips({ players }) {
-  if (!players || players.length === 0) return null
-  return (
-    <div className="set-players-row">
-      {players.map((p) => (
-        <span key={p.id} className="set-player-chip">
-          <PlayerAvatar name={p.name} pasfoto={p.pasfoto} size={22} />
-          <span>{p.name}</span>
-        </span>
-      ))}
     </div>
   )
 }
@@ -410,23 +470,21 @@ export function BestWorstSetSlide({ stats }) {
       <h2 className="slide-heading">Jullie beste en minste set</h2>
       <div className="versus-cards">
         {best && (
-          <div className="highlight-card card-good">
+          <div className="highlight-card card-good reveal-item" style={revealStyle(0)}>
             <span className="card-tag">BESTE SET (+{best.point_diff})</span>
             <div className="card-big-score">{best.score}</div>
             <div className="card-meta">
-              Een walk-over tegen {best.opponent} in set {best.set_number} ({formatDateNL(best.date)})
+              Tegen {best.opponent} · set {best.set_number}
             </div>
-            <SetPlayersChips players={best.players} />
           </div>
         )}
         {worst && (
-          <div className="highlight-card card-bad">
+          <div className="highlight-card card-bad reveal-item" style={revealStyle(1)}>
             <span className="card-tag">MINSTE SET ({worst.point_diff})</span>
             <div className="card-big-score">{worst.score}</div>
             <div className="card-meta">
-              Snel vergeten tegen {worst.opponent} in set {worst.set_number} ({formatDateNL(worst.date)})
+              Tegen {worst.opponent} · set {worst.set_number}
             </div>
-            <SetPlayersChips players={worst.players} />
           </div>
         )}
       </div>
@@ -444,20 +502,20 @@ export function ComebackChokeSlide({ stats }) {
       <h2 className="slide-heading">Van diep dal naar winst — en andersom</h2>
       <div className="versus-cards">
         {comeback && (
-          <div className="highlight-card card-good">
+          <div className="highlight-card card-good reveal-item" style={revealStyle(0)}>
             <span className="card-tag">GROOTSTE COMEBACK</span>
             <div className="card-big-score">-{comeback.max_deficit} → +{comeback.point_diff}</div>
             <div className="card-meta">
-              Jullie stonden {comeback.max_deficit_score} achter tegen {comeback.opponent} (set {comeback.set_number}), maar pakten &apos;m alsnog met {comeback.score}!
+              Van achterstand naar setwinst tegen {comeback.opponent} · {comeback.score}
             </div>
           </div>
         )}
         {choke && (
-          <div className="highlight-card card-bad">
+          <div className="highlight-card card-bad reveal-item" style={revealStyle(1)}>
             <span className="card-tag">PIJNLIJKSTE OMMESLAG</span>
             <div className="card-big-score">+{choke.max_lead} → {choke.point_diff}</div>
             <div className="card-meta">
-              Een {choke.max_lead_score} voorsprong tegen {choke.opponent} (set {choke.set_number}) glipte uiteindelijk uit handen ({choke.score}).
+              De voorsprong glipte weg tegen {choke.opponent} · {choke.score}
             </div>
           </div>
         )}
@@ -466,7 +524,7 @@ export function ComebackChokeSlide({ stats }) {
   )
 }
 
-export function SetTempoSlide({ stats }) {
+export function SetTempoSlide({ stats, active }) {
   const fastest = stats.highest_tempo_set
   const slowest = stats.lowest_tempo_set
 
@@ -475,24 +533,24 @@ export function SetTempoSlide({ stats }) {
       <span className="eyebrow">TEMPO</span>
       <h2 className="slide-heading">In de hoogste of laagste versnelling</h2>
       <p className="story-copy">
-        Settempo op basis van punten per minuut, gemeten tussen het eerste en laatste gelogde punt.
+        Welke sets vlogen voorbij en welke vroegen om geduld?
       </p>
       <div className="versus-cards">
         {fastest && (
-          <div className="highlight-card card-good">
+          <div className="highlight-card card-good reveal-item" style={revealStyle(0)}>
             <span className="card-tag">HOOGSTE SETTEMPO</span>
-            <div className="card-big-score">{fastest.points_per_minute.toLocaleString('nl-NL')} pnt/min</div>
+            <div className="card-big-score"><CountUp value={fastest.points_per_minute} active={active} format={formatTempo} /> pnt/min</div>
             <div className="card-meta">
-              {fastest.points_played} punten in {fastest.duration_formatted} tegen {fastest.opponent} (set {fastest.set_number}, {formatDateNL(fastest.date)})
+              Tegen {fastest.opponent} · set {fastest.set_number} · {fastest.score}
             </div>
           </div>
         )}
         {slowest && (
-          <div className="highlight-card card-bad">
+          <div className="highlight-card card-bad reveal-item" style={revealStyle(1)}>
             <span className="card-tag">LAAGSTE SETTEMPO</span>
-            <div className="card-big-score">{slowest.points_per_minute.toLocaleString('nl-NL')} pnt/min</div>
+            <div className="card-big-score"><CountUp value={slowest.points_per_minute} active={active} format={formatTempo} /> pnt/min</div>
             <div className="card-meta">
-              {slowest.points_played} punten in {slowest.duration_formatted} tegen {slowest.opponent} (set {slowest.set_number}, {formatDateNL(slowest.date)})
+              Tegen {slowest.opponent} · set {slowest.set_number} · {slowest.score}
             </div>
           </div>
         )}
@@ -501,7 +559,7 @@ export function SetTempoSlide({ stats }) {
   )
 }
 
-export function MatchDurationSlide({ stats }) {
+export function MatchDurationSlide({ stats, active }) {
   const longest = stats.longest_match
   const shortest = stats.shortest_match
 
@@ -509,36 +567,33 @@ export function MatchDurationSlide({ stats }) {
     <div className="slide-content">
       <span className="eyebrow">WEDSTRIJDTIJD</span>
       <h2 className="slide-heading">De langste en kortste wedstrijd</h2>
-      <p className="story-copy">
-        Gemeten van het eerste tot het laatste punt, zonder pauzes voor of na de wedstrijd.
-      </p>
       <div className="versus-cards">
         {longest ? (
-          <div className="highlight-card card-good">
+          <div className="highlight-card card-good reveal-item" style={revealStyle(0)}>
             <span className="card-tag">LANGSTE WEDSTRIJD</span>
-            <div className="card-big-score">{longest.duration_formatted}</div>
+            <div className="card-big-score"><CountUp value={longest.duration_seconds} active={active} format={formatPlayTime} /></div>
             <div className="card-meta">
-              Tegen {longest.opponent}{longest.score ? ` (${longest.score})` : ''} · {formatDateNL(longest.date)}
+              Tegen {longest.opponent}{longest.score ? ` · ${longest.score}` : ''}
             </div>
           </div>
         ) : (
-          <div className="highlight-card">
+          <div className="highlight-card reveal-item" style={revealStyle(0)}>
             <span className="card-tag">LANGSTE WEDSTRIJD</span>
-            <div className="card-meta">Geen wedstrijd met bruikbare puntentijden beschikbaar.</div>
+            <div className="card-meta">Geen gegevens beschikbaar.</div>
           </div>
         )}
         {shortest ? (
-          <div className="highlight-card">
+          <div className="highlight-card reveal-item" style={revealStyle(1)}>
             <span className="card-tag">KORTSTE WEDSTRIJD</span>
-            <div className="card-big-score">{shortest.duration_formatted}</div>
+            <div className="card-big-score"><CountUp value={shortest.duration_seconds} active={active} format={formatPlayTime} /></div>
             <div className="card-meta">
-              Tegen {shortest.opponent}{shortest.score ? ` (${shortest.score})` : ''} · {formatDateNL(shortest.date)}
+              Tegen {shortest.opponent}{shortest.score ? ` · ${shortest.score}` : ''}
             </div>
           </div>
         ) : (
-          <div className="highlight-card">
+          <div className="highlight-card reveal-item" style={revealStyle(1)}>
             <span className="card-tag">KORTSTE WEDSTRIJD</span>
-            <div className="card-meta">Geen wedstrijd met bruikbare puntentijden beschikbaar.</div>
+            <div className="card-meta">Geen gegevens beschikbaar.</div>
           </div>
         )}
       </div>
@@ -557,24 +612,6 @@ export function OutroSlide({ stats, onRestart }) {
       <p className="story-copy">
         Dit was pas de eerste helft van het seizoen — op naar nog veel meer mooie punten, reeksen en overwinningen in de tweede helft!
       </p>
-      <div className="recap-grid">
-        <div className="recap-item">
-          <div className="recap-val">{stats.matches_analyzed}</div>
-          <div className="recap-lbl">Wedstrijden</div>
-        </div>
-        <div className="recap-item">
-          <div className="recap-val">{stats.total_points_played.toLocaleString('nl-NL')}</div>
-          <div className="recap-lbl">Punten</div>
-        </div>
-        <div className="recap-item">
-          <div className="recap-val">{stats.total_time_on_court.formatted}</div>
-          <div className="recap-lbl">Speeltijd</div>
-        </div>
-        <div className="recap-item">
-          <div className="recap-val">{stats.top_5_longest_serve_streaks?.[0]?.streak ?? 0}</div>
-          <div className="recap-lbl">Langste reeks</div>
-        </div>
-      </div>
       <button type="button" className="restart-btn" onClick={onRestart}>
         ↑ Terug naar het begin
       </button>
