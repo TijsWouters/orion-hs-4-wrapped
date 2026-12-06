@@ -391,8 +391,10 @@
   "total_points_won": 938,
   "total_points_lost": 988,
   "total_time_on_court": {
-    "seconds": 56569.7,
-    "formatted": "15h 42m 50s",
+    "seconds": 62226.7,
+    "formatted": "17h 17m 07s",
+    "average_match_seconds": 5657.0,
+    "estimated_match_count": 1,
     "per_match": [
       {
         "match_id": "0d605ac1-4266-4011-9405-81c373c6f084",
@@ -401,7 +403,8 @@
         "date": "2026-09-10T18:30:00.000Z",
         "score": "0-3",
         "duration_seconds": 4478.1,
-        "duration_formatted": "1h 14m 38s"
+        "duration_formatted": "1h 14m 38s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
@@ -410,7 +413,8 @@
         "date": "2026-09-12T10:30:00.000Z",
         "score": "3-0",
         "duration_seconds": 3882.7,
-        "duration_formatted": "1h 04m 43s"
+        "duration_formatted": "1h 04m 43s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "5516423a-39f9-42b2-8702-71c2d189f580",
@@ -419,7 +423,8 @@
         "date": "2026-09-26T15:30:00.000Z",
         "score": "3-2",
         "duration_seconds": 6069.3,
-        "duration_formatted": "1h 41m 09s"
+        "duration_formatted": "1h 41m 09s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "88ca09d0-986f-4c84-bcc2-bf181d4e3898",
@@ -428,7 +433,18 @@
         "date": "2026-10-03T15:30:00.000Z",
         "score": "2-3",
         "duration_seconds": 6834.7,
-        "duration_formatted": "1h 53m 55s"
+        "duration_formatted": "1h 53m 55s",
+        "duration_source": "scoresheet_timestamps"
+      },
+      {
+        "match_id": "82ab30c3-be86-4078-bb7c-fc390289aa84",
+        "match_reference": "H1D-DE",
+        "opponent": "Avanti HS 1",
+        "date": "2026-10-10T14:00:00.000Z",
+        "score": "0-4",
+        "duration_seconds": 5657.0,
+        "duration_formatted": "1h 34m 17s",
+        "duration_source": "average_estimate"
       },
       {
         "match_id": "6d151178-d9a7-450e-8aec-b13bfc5d46f5",
@@ -437,7 +453,8 @@
         "date": "2026-10-17T16:00:00.000Z",
         "score": "3-2",
         "duration_seconds": 5647.6,
-        "duration_formatted": "1h 34m 08s"
+        "duration_formatted": "1h 34m 08s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "1b26efbc-2df1-4893-88a4-8b55ed1f6dc4",
@@ -446,7 +463,8 @@
         "date": "2026-10-31T16:30:00.000Z",
         "score": "3-2",
         "duration_seconds": 6607.8,
-        "duration_formatted": "1h 50m 08s"
+        "duration_formatted": "1h 50m 08s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "a150f1d8-6925-4394-a0f4-948bec269d3d",
@@ -455,7 +473,8 @@
         "date": "2026-11-04T20:00:00.000Z",
         "score": "0-4",
         "duration_seconds": 5055.6,
-        "duration_formatted": "1h 24m 16s"
+        "duration_formatted": "1h 24m 16s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "51cb8fc0-5dda-4b06-b9a1-eee90d837f78",
@@ -464,7 +483,8 @@
         "date": "2026-11-14T16:30:00.000Z",
         "score": "2-3",
         "duration_seconds": 6678.7,
-        "duration_formatted": "1h 51m 19s"
+        "duration_formatted": "1h 51m 19s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "cbd3fca0-942d-4573-9be0-75a69f3215fa",
@@ -473,7 +493,8 @@
         "date": "2026-11-21T13:30:00.000Z",
         "score": "1-3",
         "duration_seconds": 4667.8,
-        "duration_formatted": "1h 17m 48s"
+        "duration_formatted": "1h 17m 48s",
+        "duration_source": "scoresheet_timestamps"
       },
       {
         "match_id": "5f6ef8a5-15bc-465a-9ed1-f207c0c1a5c8",
@@ -482,7 +503,8 @@
         "date": "2026-11-28T16:30:00.000Z",
         "score": "3-1",
         "duration_seconds": 6647.5,
-        "duration_formatted": "1h 50m 47s"
+        "duration_formatted": "1h 50m 47s",
+        "duration_source": "scoresheet_timestamps"
       }
     ]
   },
@@ -1206,7 +1228,8 @@
     "date": "2026-10-03T15:30:00.000Z",
     "score": "2-3",
     "duration_seconds": 6834.7,
-    "duration_formatted": "1h 53m 55s"
+    "duration_formatted": "1h 53m 55s",
+    "duration_source": "scoresheet_timestamps"
   },
   "shortest_match": {
     "match_id": "5ffa8a96-2ff3-41d1-b85d-f789d94ca758",
@@ -1215,6 +1238,7 @@
     "date": "2026-09-12T10:30:00.000Z",
     "score": "3-0",
     "duration_seconds": 3882.7,
-    "duration_formatted": "1h 04m 43s"
+    "duration_formatted": "1h 04m 43s",
+    "duration_source": "scoresheet_timestamps"
   }
 }

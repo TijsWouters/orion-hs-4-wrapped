@@ -213,6 +213,40 @@
   color: rgba(255, 255, 255, 0.78);
 }
 
+.music-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 9px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.music-toggle:hover,
+.music-toggle.is-on {
+  background: #ffffff;
+  color: #0b2818;
+}
+
+.music-toggle:focus-visible {
+  outline: 3px solid #bbf7d0;
+  outline-offset: 3px;
+}
+
+.music-toggle-icon {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
 .scroll-arrow {
   font-size: 1.25rem;
   animation: bounceDown 1.6s infinite;

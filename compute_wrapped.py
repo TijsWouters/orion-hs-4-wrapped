@@ -695,7 +695,47 @@ def compute_wrapped_stats(
                 "score": match_score,
                 "duration_seconds": round(match_sec, 1),
                 "duration_formatted": _format_duration(match_sec),
+                "duration_source": "scoresheet_timestamps",
             })
+
+    # Estimate played time for finished matches without usable scoresheet timings
+    # using the average measured duration from the other matches.
+    measured_match_ids = {match["match_id"] for match in match_durations}
+    matches_without_timing = [
+        match for match in finished_team_matches
+        if match.get("id") and match.get("id") not in measured_match_ids
+    ]
+    estimated_match_durations: List[Dict[str, Any]] = []
+    average_match_seconds = (
+        total_court_time_seconds / len(match_durations)
+        if match_durations else 0.0
+    )
+    if average_match_seconds > 0:
+        for match in matches_without_timing:
+            teams = match.get("teams") or []
+            our_idx = next((i for i, t in enumerate(teams) if t.get("id") == team_id), -1)
+            if our_idx < 0 or len(teams) < 2:
+                continue
+            result = match.get("result") or []
+            match_score = (
+                _format_score(int(result[our_idx]), int(result[1 - our_idx]))
+                if len(result) >= 2 else None
+            )
+            estimated_match_durations.append({
+                "match_id": match.get("id"),
+                "match_reference": match.get("reference") or match.get("id", "")[:8],
+                "opponent": teams[1 - our_idx].get("name", "Unknown"),
+                "date": match.get("timestamp"),
+                "score": match_score,
+                "duration_seconds": round(average_match_seconds, 1),
+                "duration_formatted": _format_duration(average_match_seconds),
+                "duration_source": "average_estimate",
+            })
+        total_court_time_seconds += average_match_seconds * len(estimated_match_durations)
+    all_match_time_records = sorted(
+        [*match_durations, *estimated_match_durations],
+        key=lambda match: match.get("date") or "",
+    )
 
     # A match reference may still contain the final set score when its full
     # scoresheet could not be fetched. This is only one known set, so include
@@ -858,7 +898,9 @@ def compute_wrapped_stats(
         "total_time_on_court": {
             "seconds": round(total_court_time_seconds, 1),
             "formatted": _format_duration(total_court_time_seconds),
-            "per_match": match_durations,
+            "average_match_seconds": round(average_match_seconds, 1) if match_durations else None,
+            "estimated_match_count": len(estimated_match_durations),
+            "per_match": all_match_time_records,
         },
         "most_points_played": most_points_played,
         "best_servers": best_servers,

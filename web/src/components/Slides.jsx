@@ -38,16 +38,18 @@ function formatPlayTime(seconds) {
   const hours = Math.floor(totalSeconds / 3600)
   const minutes = Math.floor((totalSeconds % 3600) / 60)
   const remainingSeconds = totalSeconds % 60
-  return [hours > 0 ? `${hours}h` : '', minutes > 0 || hours > 0 ? `${minutes}m` : '', `${remainingSeconds}s`]
-    .filter(Boolean)
-    .join(' ')
+  const formattedSeconds = String(remainingSeconds).padStart(2, '0')
+  if (hours > 0) {
+    return `${hours}h ${String(minutes).padStart(2, '0')}m ${formattedSeconds}s`
+  }
+  return `${minutes}m ${formattedSeconds}s`
 }
 
 const formatPercent = (value) => `${Number(value).toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`
 const formatTempo = (value) => Number(value).toLocaleString('nl-NL', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
 const revealStyle = (index) => ({ '--reveal-delay': `${Math.min(index, 12) * 42}ms` })
 
-export function IntroSlide({ stats }) {
+export function IntroSlide({ stats, musicEnabled, onToggleMusic }) {
   return (
     <div className="slide-content slide-center">
       {stats.team.logo && (
@@ -58,6 +60,16 @@ export function IntroSlide({ stats }) {
       <p className="hero-subtitle">
         {stats.matches_analyzed} wedstrijden, talloze rally&apos;s en één team. Klaar voor jullie terugblik?
       </p>
+      <button
+        type="button"
+        className={`music-toggle${musicEnabled ? ' is-on' : ''}`}
+        onClick={onToggleMusic}
+        aria-pressed={musicEnabled}
+        aria-label={musicEnabled ? 'Muziek uitzetten' : 'Muziek aanzetten'}
+      >
+        <span className="music-toggle-icon" aria-hidden="true">♫</span>
+        <span>Muziek {musicEnabled ? 'uit' : 'aan'}</span>
+      </button>
       <div className="scroll-hint" aria-hidden="true">
         <span>Scroll omlaag</span>
         <span className="scroll-arrow">↓</span>

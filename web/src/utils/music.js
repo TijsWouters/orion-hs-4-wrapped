@@ -9,6 +9,7 @@ class WrappedMusicPlayer {
     this.masterGain = null
     this.timerId = null
     this.isPlaying = false
+    this.startRequest = 0
     this.step = 0
   }
 
@@ -20,9 +21,6 @@ class WrappedMusicPlayer {
       this.masterGain = this.ctx.createGain()
       this.masterGain.gain.value = 0.14
       this.masterGain.connect(this.ctx.destination)
-    }
-    if (this.ctx.state === 'suspended') {
-      this.ctx.resume().catch(() => {})
     }
     return true
   }
@@ -48,41 +46,56 @@ class WrappedMusicPlayer {
   }
 
   start() {
-    if (this.isPlaying) return
     if (!this._ensureContext()) return
-
-    // Upbeat 4-bar chord progression (C - G - Am - F) in Hz
-    const chords = [
-      [261.63, 329.63, 392.0], // C
-      [196.0, 246.94, 293.66], // G
-      [220.0, 261.63, 329.63], // Am
-      [174.61, 220.0, 261.63], // F
-    ]
-    const arpPattern = [0, 1, 2, 1, 2, 1, 0, 2]
-
-    this.isPlaying = true
-    const tick = () => {
-      if (!this.isPlaying) return
-      const chordIdx = Math.floor(this.step / 8) % chords.length
-      const noteIdx = arpPattern[this.step % 8]
-      const chord = chords[chordIdx]
-
-      // Warm bass/pad on the downbeat of each bar
-      if (this.step % 8 === 0) {
-        this._playNote(chord[0] / 2, 1.45, 'sine', 0.35)
-        this._playNote(chord[1], 1.2, 'sine', 0.12)
-      }
-
-      // Gentle upbeat plucky synth
-      this._playNote(chord[noteIdx] * 2, 0.28, 'triangle', 0.14)
-      this.step += 1
+    if (this.isPlaying) {
+      if (this.ctx.state !== 'running') this.ctx.resume().catch(() => {})
+      return
     }
 
-    tick()
-    this.timerId = window.setInterval(tick, 220)
+    const request = ++this.startRequest
+    const beginPlayback = () => {
+      if (request !== this.startRequest || this.isPlaying || this.ctx?.state !== 'running') return
+
+      // Upbeat 4-bar chord progression (C - G - Am - F) in Hz
+      const chords = [
+        [261.63, 329.63, 392.0], // C
+        [196.0, 246.94, 293.66], // G
+        [220.0, 261.63, 329.63], // Am
+        [174.61, 220.0, 261.63], // F
+      ]
+      const arpPattern = [0, 1, 2, 1, 2, 1, 0, 2]
+
+      this.isPlaying = true
+      const tick = () => {
+        if (!this.isPlaying) return
+        const chordIdx = Math.floor(this.step / 8) % chords.length
+        const noteIdx = arpPattern[this.step % 8]
+        const chord = chords[chordIdx]
+
+        // Warm bass/pad on the downbeat of each bar
+        if (this.step % 8 === 0) {
+          this._playNote(chord[0] / 2, 1.45, 'sine', 0.35)
+          this._playNote(chord[1], 1.2, 'sine', 0.12)
+        }
+
+        // Gentle upbeat plucky synth
+        this._playNote(chord[noteIdx] * 2, 0.28, 'triangle', 0.14)
+        this.step += 1
+      }
+
+      tick()
+      this.timerId = window.setInterval(tick, 220)
+    }
+
+    if (this.ctx.state === 'running') {
+      beginPlayback()
+    } else {
+      this.ctx.resume().then(beginPlayback).catch(() => {})
+    }
   }
 
   stop() {
+    this.startRequest += 1
     this.isPlaying = false
     if (this.timerId !== null) {
       window.clearInterval(this.timerId)

@@ -22,11 +22,17 @@ import {
 import './App.css'
 
 const SLIDE_DEFINITIONS = [
-  { id: 'intro', theme: 'theme-emerald', render: (s) => <IntroSlide stats={s} /> },
+  {
+    id: 'intro',
+    theme: 'theme-emerald',
+    render: (s, _restart, _active, musicEnabled, onToggleMusic) => (
+      <IntroSlide stats={s} musicEnabled={musicEnabled} onToggleMusic={onToggleMusic} />
+    ),
+  },
   { id: 'calendar', theme: 'theme-violet', render: (s) => <CalendarSlide stats={s} /> },
-  { id: 'totals', theme: 'theme-violet', render: (s, _restart, active) => <TotalsSlide stats={s} active={active} /> },
+  { id: 'totals', theme: 'theme-sunset', render: (s, _restart, active) => <TotalsSlide stats={s} active={active} /> },
   { id: 'play-time', theme: 'theme-ocean', render: (s, _restart, active) => <TeamPlayTimeSlide stats={s} active={active} /> },
-  { id: 'squad', theme: 'theme-ocean', render: (s) => <SquadSlide stats={s} /> },
+  { id: 'squad', theme: 'theme-indigo', render: (s) => <SquadSlide stats={s} /> },
   { id: 'opponents', theme: 'theme-teal', render: (s) => <OpponentsSlide stats={s} /> },
   { id: 'locations', theme: 'theme-lime', render: (s) => <LocationsSlide stats={s} /> },
   { id: 'top-points', theme: 'theme-sunset', render: (s, _restart, active) => <TopPointsSlide stats={s} active={active} /> },
@@ -46,6 +52,7 @@ const SLIDE_DEFINITIONS = [
 
 export default function App() {
   const [activeIndex, setActiveIndex] = useState(0)
+  const [musicEnabled, setMusicEnabled] = useState(false)
   const containerRef = useRef(null)
   const slideRefs = useRef([])
 
@@ -60,10 +67,15 @@ export default function App() {
     scrollToSlide(0)
   }, [scrollToSlide])
 
-  // Start the soundtrack when the story reaches its second slide.
-  useEffect(() => {
-    if (activeIndex >= 1) musicPlayer.start()
-  }, [activeIndex])
+  const toggleMusic = () => {
+    if (musicEnabled) {
+      musicPlayer.stop()
+      setMusicEnabled(false)
+    } else {
+      musicPlayer.start()
+      setMusicEnabled(true)
+    }
+  }
 
   useEffect(() => () => musicPlayer.stop(), [])
 
@@ -148,7 +160,7 @@ export default function App() {
               <div className="slide-counter">
                 {idx + 1} / {SLIDE_DEFINITIONS.length}
               </div>
-              {slide.render(stats, restart, idx === activeIndex)}
+              {slide.render(stats, restart, idx === activeIndex, musicEnabled, toggleMusic)}
             </div>
           </section>
         ))}
