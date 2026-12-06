@@ -16,7 +16,6 @@ results.json
 
 # Web frontend build & dependencies
 web/node_modules/
-web/dist/
 
 .dwf_api_cache.json
 .dwf_session.json
